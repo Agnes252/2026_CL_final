@@ -1,0 +1,34 @@
+{
+  "frozen": {
+    "path": "../zh-baseline-5b-data/tokenizer/tokenizer.model",
+    "vocab_size": 24000,
+    "special": {
+      "unk": 0,
+      "bos": 1,
+      "eos": 2,
+      "pad": 3
+    }
+  },
+  "ours": {
+    "path": "/root/zh-llm-cl/tokenizer/zh_sp_24k.model",
+    "vocab_size": 24000,
+    "special": {
+      "unk": 0,
+      "bos": 1,
+      "eos": 2,
+      "pad": 3
+    }
+  },
+  "special_ids_match": true,
+  "pieces_frozen": 24000,
+  "pieces_ours": 24000,
+  "pieces_intersection": 23882,
+  "pieces_jaccard": 0.9902,
+  "probe_roundtrip_ok": 7,
+  "probe_num": 7,
+  "probe_token_seqs_identical": 0,
+  "train_line_roundtrip_ok": 2000,
+  "train_line_num": 2000,
+  "train_line_token_seqs_identical": 1,
+  "verdict": "OK - self-trained tokenizer is a valid drop-in (differences vs frozen are recorded above)"
+}

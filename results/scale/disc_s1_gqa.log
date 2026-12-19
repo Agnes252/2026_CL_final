@@ -1,0 +1,122 @@
+[fewclue/chid] 2002 rows
+  [cls] 8/2002 rows (25.7 rows/s)
+  [cls] 1008/2002 rows (600.9 rows/s)
+  [cls] 2002/2002 rows (675.6 rows/s)
+{"task": "fewclue/chid", "n_scored": 2002, "accuracy": 0.354146}
+[fewclue/eprstmt] 610 labeled rows x 2 choices
+  [cls] 8/610 rows (1611.2 rows/s)
+{"task": "fewclue/eprstmt", "n_scored": 610, "accuracy": 0.75082}
+[fewclue/bustm] 1772 labeled rows x 2 choices
+  [cls] 8/1772 rows (1677.3 rows/s)
+  [cls] 1008/1772 rows (1714.7 rows/s)
+{"task": "fewclue/bustm", "n_scored": 1772, "accuracy": 0.505643}
+[fewclue/ocnli] 2520 labeled rows x 3 choices
+  [cls] 8/2520 rows (1531.7 rows/s)
+  [cls] 1008/2520 rows (1546.8 rows/s)
+  [cls] 2008/2520 rows (1543.5 rows/s)
+{"task": "fewclue/ocnli", "n_scored": 2520, "accuracy": 0.33254}
+[fewclue/csldcp] 1784 labeled rows x 67 choices
+  [cls] 8/1784 rows (48.7 rows/s)
+  [cls] 1008/1784 rows (63.8 rows/s)
+{"task": "fewclue/csldcp", "n_scored": 1784, "accuracy": 0.169283}
+[fewclue/tnews] 2010 labeled rows x 15 choices
+  [cls] 8/2010 rows (340.5 rows/s)
+  [cls] 1008/2010 rows (417.9 rows/s)
+  [cls] 2008/2010 rows (416.4 rows/s)
+{"task": "fewclue/tnews", "n_scored": 2010, "accuracy": 0.397512}
+[fewclue/iflytek] 1749 labeled rows x 119 choices
+  [cls] 8/1749 rows (36.1 rows/s)
+  [cls] 1008/1749 rows (30.5 rows/s)
+{"task": "fewclue/iflytek", "n_scored": 1749, "accuracy": 0.176672}
+[fewclue/cluewsc] 976 labeled rows x 2 choices
+  [cls] 8/976 rows (1505.5 rows/s)
+{"task": "fewclue/cluewsc", "n_scored": 976, "accuracy": 0.487705}
+[fewclue/csl] 2838 labeled rows x 2 choices
+  [cls] 8/2838 rows (1196.1 rows/s)
+  [cls] 1008/2838 rows (1177.3 rows/s)
+  [cls] 2008/2838 rows (1151.9 rows/s)
+{"task": "fewclue/csl", "n_scored": 2838, "accuracy": 0.500352}
+[clue/afqmc] 4316 labeled rows x 2 choices
+  [cls] 8/4316 rows (1662.6 rows/s)
+  [cls] 1008/4316 rows (1672.2 rows/s)
+  [cls] 2008/4316 rows (1672.2 rows/s)
+  [cls] 3008/4316 rows (1668.2 rows/s)
+  [cls] 4008/4316 rows (1668.7 rows/s)
+{"task": "clue/afqmc", "n_scored": 4316, "accuracy": 0.689064}
+[clue/tnews] 10000 labeled rows x 15 choices
+  [cls] 8/10000 rows (427.9 rows/s)
+  [cls] 1008/10000 rows (427.5 rows/s)
+  [cls] 2008/10000 rows (427.0 rows/s)
+  [cls] 3008/10000 rows (427.1 rows/s)
+  [cls] 4008/10000 rows (426.6 rows/s)
+  [cls] 5008/10000 rows (424.5 rows/s)
+  [cls] 6008/10000 rows (423.1 rows/s)
+  [cls] 7008/10000 rows (422.8 rows/s)
+  [cls] 8008/10000 rows (422.8 rows/s)
+  [cls] 9008/10000 rows (422.9 rows/s)
+{"task": "clue/tnews", "n_scored": 10000, "accuracy": 0.3451}
+[clue/iflytek] 2599 labeled rows x 119 choices
+  [cls] 8/2599 rows (34.9 rows/s)
+  [cls] 1008/2599 rows (30.7 rows/s)
+  [cls] 2008/2599 rows (30.9 rows/s)
+{"task": "clue/iflytek", "n_scored": 2599, "accuracy": 0.150827}
+[clue/ocnli] 2950 labeled rows x 3 choices
+  [cls] 8/2950 rows (1527.4 rows/s)
+  [cls] 1008/2950 rows (1505.3 rows/s)
+  [cls] 2008/2950 rows (1511.3 rows/s)
+{"task": "clue/ocnli", "n_scored": 2950, "accuracy": 0.304407}
+[clue/cluewsc2020] 304 labeled rows x 2 choices
+  [cls] 8/304 rows (1652.3 rows/s)
+{"task": "clue/cluewsc2020", "n_scored": 304, "accuracy": 0.582237}
+[clue/csl] 3000 labeled rows x 2 choices
+  [cls] 8/3000 rows (1261.6 rows/s)
+  [cls] 1008/3000 rows (1243.9 rows/s)
+  [cls] 2008/3000 rows (1241.2 rows/s)
+{"task": "clue/csl", "n_scored": 3000, "accuracy": 0.5}
+[clue/cmnli] 12241 labeled rows x 3 choices
+  [cls] 8/12241 rows (1254.3 rows/s)
+  [cls] 1008/12241 rows (1448.2 rows/s)
+  [cls] 2008/12241 rows (1440.1 rows/s)
+  [cls] 3008/12241 rows (1444.9 rows/s)
+  [cls] 4008/12241 rows (1445.7 rows/s)
+  [cls] 5008/12241 rows (1445.4 rows/s)
+  [cls] 6008/12241 rows (1447.5 rows/s)
+  [cls] 7008/12241 rows (1448.1 rows/s)
+  [cls] 8008/12241 rows (1448.3 rows/s)
+  [cls] 9008/12241 rows (1449.1 rows/s)
+  [cls] 10008/12241 rows (1452.5 rows/s)
+  [cls] 11008/12241 rows (1457.9 rows/s)
+  [cls] 12008/12241 rows (1461.5 rows/s)
+{"task": "clue/cmnli", "n_scored": 12241, "accuracy": 0.335103}
+[clue/chid] 3218 groups / 23011 slots
+  [cls] 8/23011 rows (480.5 rows/s)
+  [cls] 1008/23011 rows (454.0 rows/s)
+  [cls] 2008/23011 rows (454.5 rows/s)
+  [cls] 3008/23011 rows (454.1 rows/s)
+  [cls] 4008/23011 rows (455.4 rows/s)
+  [cls] 5008/23011 rows (456.1 rows/s)
+  [cls] 6008/23011 rows (456.2 rows/s)
+  [cls] 7008/23011 rows (454.2 rows/s)
+  [cls] 8008/23011 rows (455.3 rows/s)
+  [cls] 9008/23011 rows (456.2 rows/s)
+  [cls] 10008/23011 rows (455.6 rows/s)
+  [cls] 11008/23011 rows (455.7 rows/s)
+  [cls] 12008/23011 rows (455.8 rows/s)
+  [cls] 13008/23011 rows (456.3 rows/s)
+  [cls] 14008/23011 rows (456.4 rows/s)
+  [cls] 15008/23011 rows (456.5 rows/s)
+  [cls] 16008/23011 rows (456.9 rows/s)
+  [cls] 17008/23011 rows (457.1 rows/s)
+  [cls] 18008/23011 rows (457.1 rows/s)
+  [cls] 19008/23011 rows (457.0 rows/s)
+  [cls] 20008/23011 rows (457.2 rows/s)
+  [cls] 21008/23011 rows (457.5 rows/s)
+  [cls] 22008/23011 rows (457.5 rows/s)
+  [cls] 23008/23011 rows (457.7 rows/s)
+{"task": "clue/chid", "n_groups": 3218, "n_slots": 23011, "group_accuracy": 0.003418}
+[clue/c3] 3816 rows
+  [cls] 8/3816 rows (317.5 rows/s)
+  [cls] 1008/3816 rows (929.6 rows/s)
+  [cls] 2008/3816 rows (923.0 rows/s)
+  [cls] 3008/3816 rows (791.5 rows/s)
+{"task": "clue/c3", "n_scored": 3816, "accuracy": 0.333857}

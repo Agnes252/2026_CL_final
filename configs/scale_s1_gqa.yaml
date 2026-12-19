@@ -1,0 +1,36 @@
+# Scaling S1 / GQA: identical to scale_s1_mha.yaml except n_kv_head 5 -> 1
+# (5 query heads share each KV head, same 5:1 grouping as the main run).
+# Expected total parameters: 22,000,448 (= 22,983,488 - 6 * 163,840)
+# Token budget: 1.25B (~54.5 tokens/param, matched to the main run).
+model:
+  n_layer: 6
+  n_embd: 320
+  n_head: 5          # query heads
+  n_kv_head: 1       # GQA: 5 query heads share each KV head
+  head_dim: 64
+  ffn_hidden: 1344
+  vocab_size: 24000
+  sequence_len: 1024
+  rope_theta: 1000000.0
+  norm_eps: 1.0e-6
+
+train:
+  total_batch_seqs: 64      # global batch = 64 sequences = 65,536 tokens/step
+  lr: 1.0e-3
+  min_lr: 1.0e-4
+  warmup_frac: 0.01         # warmup over first 1% of steps
+  weight_decay: 0.1         # applied to matrix params (ndim >= 2) only
+  betas: [0.9, 0.95]
+  adam_eps: 1.0e-8
+  grad_clip: 1.0
+  amp: bf16                 # bf16 | fp16 | fp32
+  init_std: 0.02
+  seed: 42
+
+data:
+  bin: ../zh-baseline-5b-data/pretrain/train5b.bin
+  order: ../zh-baseline-5b-data/pretrain/global_order5b.npy
+  eval_dir: ../zh-baseline-5b-data/eval
+
+tokenizer:
+  model: ../zh-baseline-5b-data/tokenizer/tokenizer.model

@@ -1,0 +1,5 @@
+{"set": "fineweb2_dev", "bpb": 1.446298}
+{"set": "fineweb2_test", "bpb": 1.587242}
+{"set": "wikipedia_dev", "bpb": 1.388907}
+{"set": "wikipedia_test", "bpb": 1.450107}
+{"mean_dev": 1.417603, "mean_test": 1.518674}

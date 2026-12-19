@@ -1,0 +1,84 @@
+{
+ "generated_by": "scripts/run_scaling.py",
+ "zhoblimp_task": "zhoblimp",
+ "rows": [
+  {
+   "size_key": "92M",
+   "size": "92M",
+   "variant": "mha",
+   "params": 91686016,
+   "tokens": 5000000000,
+   "train_hours": "9.0 (main run)",
+   "bpb_fw2_dev": 1.319937052233464,
+   "bpb_mean_dev": 1.2864523440672326,
+   "bpb_mean_test": 1.3792263354245449,
+   "zhoblimp": 0.8383615819209039,
+   "disc_avg": 0.3988996441202571
+  },
+  {
+   "size_key": "92M",
+   "size": "92M",
+   "variant": "gqa",
+   "params": 83821696,
+   "tokens": 5000000000,
+   "train_hours": "7.0 (main run)",
+   "bpb_fw2_dev": 1.3393376654321911,
+   "bpb_mean_dev": 1.304522176319605,
+   "bpb_mean_test": 1.3985925953260199,
+   "zhoblimp": 0.8232203389830508,
+   "disc_avg": 0.40086094887699253
+  },
+  {
+   "size_key": "S1",
+   "size": "S1 (23.0M)",
+   "variant": "mha",
+   "params": 22983488,
+   "tokens": 1250000000,
+   "train_hours": "0.70",
+   "bpb_fw2_dev": 1.5276107549519276,
+   "bpb_mean_dev": 1.5015152617328469,
+   "bpb_mean_test": 1.6033909886068014,
+   "zhoblimp": 0.8098305084745763,
+   "disc_avg": 0.3795805505782761
+  },
+  {
+   "size_key": "S1",
+   "size": "S1 (22.0M)",
+   "variant": "gqa",
+   "params": 22000448,
+   "tokens": 1250000000,
+   "train_hours": "0.63",
+   "bpb_fw2_dev": 1.5480431476077665,
+   "bpb_mean_dev": 1.5248010473933904,
+   "bpb_mean_test": 1.6252516403896475,
+   "zhoblimp": 0.8106497175141243,
+   "disc_avg": 0.3843715015931152
+  },
+  {
+   "size_key": "S2",
+   "size": "S2 (38.4M)",
+   "variant": "mha",
+   "params": 38447104,
+   "tokens": 2100000000,
+   "train_hours": "2.14",
+   "bpb_fw2_dev": 1.4289776617212864,
+   "bpb_mean_dev": 1.4004542884220297,
+   "bpb_mean_test": 1.5012541699405784,
+   "zhoblimp": 0.8311016949152542,
+   "disc_avg": 0.38267622802337936
+  },
+  {
+   "size_key": "S2",
+   "size": "S2 (35.7M)",
+   "variant": "gqa",
+   "params": 35743744,
+   "tokens": 2100000000,
+   "train_hours": "1.85",
+   "bpb_fw2_dev": 1.4462979187123162,
+   "bpb_mean_dev": 1.4176026589160033,
+   "bpb_mean_test": 1.518674319519218,
+   "zhoblimp": 0.8342090395480226,
+   "disc_avg": 0.37472017871860674
+  }
+ ]
+}
